@@ -1,0 +1,19 @@
+{
+  "name": "interactup-v12-mysql",
+  "version": "12.0.0",
+  "private": true,
+  "description": "InteractUp v7 UI with MySQL registration persistence and SMTP email confirmation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5",
+    "nodemailer": "^6.9.16"
+  }
+}

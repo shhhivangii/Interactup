@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INTERACTUP — Conquer Stage Fear, Find Your People</title>
+  <meta name="description" content="InteractUp is a registered national-level youth NGO empowering 5,000+ students across 45+ colleges through impromptu speaking, live debates, wellness circles, startup sprints, and brand-campus partnerships." />
+  <meta property="og:title" content="INTERACTUP — Conquer Stage Fear, Find Your People" />
+  <meta property="og:description" content="National student builder community for public speaking, soft-skills casing, startup sprints, campus chapters, and corporate partnerships." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#8098F8" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Crect x='4' y='4' width='52' height='52' rx='11' fill='%238098F8' stroke='%2390D0D0' stroke-width='3'/%3E%3Ctext x='30' y='41' font-family='Inter,Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='%23111827'%3EIU%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="light-mode home-route">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo" data-route="home">INTERACTUP</a>
+
+      <nav class="nav-links" id="primaryNav" aria-label="Main navigation">
+        <a href="#home" class="nav-item active-nav" data-route="home">Home</a>
+
+        <!-- Competitions Dropdown -->
+        <div class="nav-dropdown" data-group="competitions">
+          <button type="button" class="nav-item dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            Competitions
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#active-competitions" class="dropdown-item" data-route="active-competitions" role="menuitem">Active Competitions</a>
+            <a href="#immersion" class="dropdown-item" data-route="immersion" role="menuitem">Immersion</a>
+            <a href="#streak-arena" class="dropdown-item" data-route="streak-arena" role="menuitem">Streak Arena</a>
+            <a href="#event-gallery" class="dropdown-item" data-route="event-gallery" role="menuitem">Event Gallery</a>
+          </div>
+        </div>
+
+        <!-- Community Dropdown -->
+        <div class="nav-dropdown" data-group="community">
+          <button type="button" class="nav-item dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            Community
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#speak-booth" class="dropdown-item" data-route="speak-booth" role="menuitem">Speak Booth</a>
+            <a href="#circle-matches" class="dropdown-item" data-route="circle-matches" role="menuitem">Circle Matches</a>
+            <a href="#national-core-committee" class="dropdown-item" data-route="national-core-committee" role="menuitem">National Core Committee</a>
+            <a href="#members" class="dropdown-item" data-route="members" role="menuitem">Members</a>
+            <a href="#startup-launch" class="dropdown-item" data-route="startup-launch" role="menuitem">Startup Launch</a>
+            <a href="#mind-nutrients" class="dropdown-item" data-route="mind-nutrients" role="menuitem">Mind Nutrients</a>
+          </div>
+        </div>
+
+        <a href="#partners" class="nav-item" data-route="partners">Partners</a>
+        <a href="#news" class="nav-item" data-route="news">News</a>
+        <a href="#other" class="nav-item" data-route="other">Other</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="quickSearchBtn" class="icon-theme-btn" title="Quick Search (Ctrl+K)" aria-label="Open Quick Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" id="headerThemeToggle" class="icon-theme-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Dark Mode">
+          <svg class="sun-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn-whatsapp open-portal-modal" data-modal-title="InteractUp WhatsApp Official" data-modal-type="whatsapp">Join WhatsApp</button>
+
+        <button type="button" id="mobileMenuBtn" class="icon-theme-btn mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <svg class="menu-open-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="menu-close-icon hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Responsive Drawer Menu -->
+    <div id="mobileDrawer" class="mobile-drawer hidden" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-inner">
+        <a href="#home" class="mobile-link" data-route="home">Home</a>
+        <div class="mobile-group-label">Competitions</div>
+        <a href="#active-competitions" class="mobile-sublink" data-route="active-competitions">Active Competitions</a>
+        <a href="#immersion" class="mobile-sublink" data-route="immersion">Immersion</a>
+        <a href="#streak-arena" class="mobile-sublink" data-route="streak-arena">Streak Arena</a>
+        <a href="#event-gallery" class="mobile-sublink" data-route="event-gallery">Event Gallery</a>
+        <div class="mobile-group-label">Community</div>
+        <a href="#speak-booth" class="mobile-sublink" data-route="speak-booth">Speak Booth</a>
+        <a href="#circle-matches" class="mobile-sublink" data-route="circle-matches">Circle Matches</a>
+        <a href="#national-core-committee" class="mobile-sublink" data-route="national-core-committee">National Core Committee</a>
+        <a href="#members" class="mobile-sublink" data-route="members">Members</a>
+        <a href="#startup-launch" class="mobile-sublink" data-route="startup-launch">Startup Launch</a>
+        <a href="#mind-nutrients" class="mobile-sublink" data-route="mind-nutrients">Mind Nutrients</a>
+        <div class="mobile-group-label">Explore</div>
+        <a href="#partners" class="mobile-link" data-route="partners">Partners &amp; Colleges</a>
+        <a href="#news" class="mobile-link" data-route="news">News</a>
+        <a href="#other" class="mobile-link" data-route="other">Other &amp; FAQ</a>
+        <button type="button" class="btn-whatsapp open-portal-modal mobile-wa-btn" data-modal-title="InteractUp WhatsApp Official" data-modal-type="whatsapp">Join WhatsApp Community</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+
+    <!-- =========================================================
+         VIEW 1: HOME SCREEN (Figma Palette + Aligned Landscape Layout)
+         ========================================================= -->
+    <div id="view-home" class="page-view active-view">
+
+      <!-- BAND 1: ALIGNED EDITORIAL HERO (Off-White #F2F3F3 / Dark Navy #111827) -->
+      <section class="ed-band ed-hero-band">
+        <div class="ed-container ed-hero-grid">
+          <div class="ed-hero-copy reveal-item">
+            <span class="ed-eyebrow">India's Free Student Speaking &amp; Leadership Community</span>
+            <h1 class="ed-hero-title">
+              Conquer stage fear,<br><span class="ed-accent-purple">find your people</span>
+            </h1>
+            <div class="ed-hero-lead">
+              <p>
+                A free student community for impromptu speaking, live debates, wellness circles, and real-world startup sprints across 45+ Indian campuses.
+              </p>
+              <div class="ed-cta-row">
+                <a href="#circle-matches" data-route="circle-matches" class="ed-btn ed-btn-periwinkle">
+                  Find Your Circle &rarr;
+                </a>
+                <a href="#speak-booth" data-route="speak-booth" class="ed-btn ed-btn-outline">
+                  Try 30-Sec Speaker Booth
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-hero-visual reveal-item">
+            <div class="ed-media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&h=750&q=80"
+                alt="Speaker addressing a large student audience at a conference"
+                class="hero-stage-img"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 2: BY THE NUMBERS — ALIGNED IMPACT SHOWCASE -->
+      <section class="ed-band ed-surface-white" id="impactSection">
+        <div class="ed-container ed-sticky-split">
+          <div class="ed-sticky-sidebar reveal-item">
+            <span class="ed-eyebrow">Our Impact — By the Numbers</span>
+            <h2 class="ed-section-title">
+              Confidence measured in <span class="ed-accent-purple">real stages</span> conquered
+            </h2>
+            <p>
+              No gatekeeping, no paid tiers, and no club politics—just measurable transformation across speaking fluency, wellness support, and national showcases.
+            </p>
+            <div class="ed-pill-tags">
+              <span>Wellness Support &amp; Peer Chapters</span>
+              <span>Soft Skills Fluency &amp; Impromptu Debates</span>
+            </div>
+          </div>
+
+          <div class="ed-stats-grid">
+            <article class="neobrutal-card ed-stat-card ed-bar-aqua reveal-item">
+              <div class="ed-mega-num count-up" data-target="5000" data-suffix="+">5,000+</div>
+              <h3>Active Student Builders</h3>
+              <p>Undergrads, MBA candidates, and founders growing together with zero ego.</p>
+            </article>
+
+            <article class="neobrutal-card ed-stat-card ed-bar-periwinkle reveal-item">
+              <div class="ed-mega-num count-up" data-target="45" data-suffix="+">45+</div>
+              <h3>Premier Indian Campuses</h3>
+              <p>Organic cross-campus chapters connecting peers across every academic stream.</p>
+            </article>
+
+            <article class="neobrutal-card ed-stat-card ed-bar-purple reveal-item">
+              <div class="ed-mega-num count-up" data-target="120" data-suffix="+">120+</div>
+              <h3>National Showcases</h3>
+              <p>Live impromptu debates, casing conclaves, and national hackathons hosted.</p>
+            </article>
+
+            <article class="neobrutal-card ed-stat-card ed-bar-aqua reveal-item">
+              <div class="ed-mega-num count-up" data-target="98" data-suffix="%">98%</div>
+              <h3>Anxiety Reduction</h3>
+              <p>Members reporting measurable drops in stage fright within four weeks.</p>
+            </article>
+
+            <article class="neobrutal-card ed-stat-card ed-bar-periwinkle reveal-item">
+              <div class="ed-mega-num count-up" data-target="14" data-suffix="+">14+</div>
+              <h3>Inclusive Initiatives</h3>
+              <p>Peer circles spanning speaking fluency, theatre, startups, and Mind Nutrients.</p>
+            </article>
+
+            <article class="neobrutal-card ed-stat-card ed-bar-purple reveal-item">
+              <div class="ed-mega-num count-up" data-target="100" data-suffix="%">100%</div>
+              <h3>Free, Zero-Barrier Access</h3>
+              <p>Every session, coaching room, and peer chapter stays completely open to students.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 3A: ALTERNATING SPLIT 01 — TEXT LEFT / LANDSCAPE PHOTO RIGHT -->
+      <section class="ed-band ed-surface-offwhite">
+        <div class="ed-container ed-split-grid ed-text-left">
+          <div class="ed-split-copy reveal-item">
+            <span class="ed-split-index">01 / ZERO-JUDGMENT ARENA</span>
+            <h2 class="ed-section-title">Ready to eliminate stage fear?</h2>
+            <p>
+              Practice 30-second impromptu prompts and live debates in a zero-judgment peer arena. Step up to the mic, think on your feet under friendly pressure, and watch hesitation turn into clarity.
+            </p>
+            <blockquote class="ed-pullquote">
+              &ldquo;Four weeks of live impromptu rounds rewired how I speak in front of an entire auditorium.&rdquo;
+            </blockquote>
+            <a href="#speak-booth" data-route="speak-booth" class="ed-inline-link">
+              Launch the 30-Second Speaker Booth &rarr;
+            </a>
+          </div>
+
+          <div class="ed-split-media reveal-item">
+            <div class="ed-media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1200&h=750&q=80"
+                alt="Student practicing live impromptu speaking on stage"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 3B: ALTERNATING SPLIT 02 — LANDSCAPE PHOTO LEFT / TEXT RIGHT -->
+      <section class="ed-band ed-surface-white">
+        <div class="ed-container ed-split-grid ed-text-right">
+          <div class="ed-split-media reveal-item">
+            <div class="ed-media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&h=750&q=80"
+                alt="Small-group fluency mentorship session"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="ed-split-copy reveal-item">
+            <span class="ed-split-index">02 / CERTIFIED FLUENCY COACHING</span>
+            <h2 class="ed-section-title">Want to improve public speaking?</h2>
+            <p>
+              Crush stage anxiety and speaking fear in Mrs. Shweta Shukla's small-group fluency sessions. Instead of passive lectures, every participant gets live microphone time and actionable peer-and-mentor feedback.
+            </p>
+            <a href="#streak-arena" data-route="streak-arena" class="ed-inline-link">
+              Explore Fluency Streaks &amp; Certificates &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 3C: ALTERNATING SPLIT 03 — TEXT LEFT / LANDSCAPE PHOTO RIGHT -->
+      <section class="ed-band ed-surface-offwhite">
+        <div class="ed-container ed-split-grid ed-text-left">
+          <div class="ed-split-copy reveal-item">
+            <span class="ed-split-index">03 / ORGANIC NETWORKING</span>
+            <h2 class="ed-section-title">Looking for organic networking?</h2>
+            <p>
+              Exchange referrals and build genuine, zero-ego connections across 45+ Indian campuses. From MBA prep groups and startup sprints to Mind Nutrients wellness circles, find peers who genuinely cheer for your growth.
+            </p>
+            <a href="#circle-matches" data-route="circle-matches" class="ed-inline-link">
+              Take the Circle Match Quiz &rarr;
+            </a>
+          </div>
+
+          <div class="ed-split-media reveal-item">
+            <div class="ed-media-frame">
+              <img
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&h=750&q=80"
+                alt="Students collaborating organically across campuses"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 4: ACTIVE COMPETITIONS & SHOWCASES -->
+      <section class="ed-band ed-surface-white">
+        <div class="ed-container ed-sticky-split">
+          <div class="ed-sticky-sidebar reveal-item">
+            <span class="ed-eyebrow">Live &amp; Open Now</span>
+            <h2 class="ed-section-title">Active competitions &amp; showcases</h2>
+            <p>
+              Put your voice, analytical thinking, and product craft to the test across national showcases, soft-skills casing challenges, and the NEXUS Hackathon.
+            </p>
+            <a href="#active-competitions" data-route="active-competitions" class="ed-btn ed-btn-dark">
+              View All Competitions &rarr;
+            </a>
+          </div>
+
+          <div class="ed-comp-grid">
+            <article class="ed-comp-card ed-bar-periwinkle reveal-item">
+              <div class="ed-comp-top">
+                <span class="ed-card-num">01</span>
+                <h3>National Impact &amp; Achievement Showcase</h3>
+                <p>
+                  5,000+ students empowered across 45+ premier colleges and 120+ public speaking &amp; debate showcases. Discover how InteractUp creates real student goodwill &amp; leadership across India.
+                </p>
+              </div>
+              <button type="button" class="ed-btn-sm open-portal-modal" data-modal-title="National Impact & Achievement Showcase">JOIN &rarr;</button>
+            </article>
+
+            <article class="ed-comp-card ed-bar-aqua reveal-item">
+              <div class="ed-comp-top">
+                <span class="ed-card-num">02</span>
+                <h3>Collaborative Soft Skills Casing Challenge</h3>
+                <p>
+                  Solve practical business and social problems in friendly groups of 3. Excellent for learning team leadership, building active communication skills, and gaining confident collaboration experience.
+                </p>
+              </div>
+              <button type="button" class="ed-btn-sm open-portal-modal" data-modal-title="Collaborative Soft Skills Casing Challenge">JOIN &rarr;</button>
+            </article>
+
+            <article class="ed-comp-card ed-bar-purple reveal-item">
+              <div class="ed-comp-top">
+                <span class="ed-card-num">03</span>
+                <h3>Impromptu Debates &amp; Stage Presence</h3>
+                <p>
+                  Ditch the stage fright! Register for this quick, fun impromptu speaking challenge. Get a surprise topic, share your ideas in 2 minutes, and claim your certified winner badge. 100% friendly and supportive.
+                </p>
+              </div>
+              <button type="button" class="ed-btn-sm open-portal-modal" data-modal-title="Impromptu Debates & Stage Presence">JOIN &rarr;</button>
+            </article>
+
+            <article class="ed-comp-card ed-bar-periwinkle reveal-item">
+              <div class="ed-comp-top">
+                <span class="ed-card-num">04</span>
+                <h3>InteractUp NEXUS National Hackathon</h3>
+                <p>
+                  A multi-round, project-based competition where innovation meets technology. Participants redesign, develop, and deploy a functional next-gen digital identity for InteractUp.
+                </p>
+              </div>
+              <button type="button" class="ed-btn-sm open-portal-modal" data-modal-title="InteractUp NEXUS National Hackathon">JOIN &rarr;</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 5: CAMPUS CHAPTER FEATURE (Figma Card Style + Landscape Stock Photo) -->
+      <section class="ed-band ed-surface-offwhite">
+        <div class="ed-container">
+          <div class="neobrutal-card ed-chapter-card reveal-item">
+            <div class="ed-chapter-media">
+              <div class="ed-media-frame">
+                <img
+                  src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&h=750&q=80"
+                  alt="College students collaborating on campus"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div class="ed-chapter-copy">
+              <span class="ed-eyebrow ed-eyebrow-card">Campus &amp; Institutional Partnerships</span>
+              <h2 class="ed-section-title ed-card-heading">
+                Launch an official InteractUp college chapter on your campus
+              </h2>
+              <p class="ed-card-copy">
+                Partner with our National Committees to bring verified campus visibility, student-support R&amp;D, live industry projects, curated internships, and international delegation pathways directly to students across every academic stream.
+              </p>
+              <div class="ed-mini-metrics">
+                <div>
+                  <span class="ed-mini-num">45+</span>
+                  <span class="ed-mini-label">Partner colleges nationwide</span>
+                </div>
+                <div>
+                  <span class="ed-mini-num">100%</span>
+                  <span class="ed-mini-label">Verified student-led committees</span>
+                </div>
+              </div>
+              <a href="#partners" data-route="partners" class="ed-btn ed-btn-periwinkle">
+                Explore Campus Chapters &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 6: LANDMARK MILESTONES — ALIGNED DUAL PANELS -->
+      <section class="ed-band ed-surface-white">
+        <div class="ed-container">
+          <div class="ed-section-header reveal-item">
+            <div>
+              <span class="ed-eyebrow">Hall of Fame</span>
+              <h2 class="ed-section-title">Landmark milestones</h2>
+            </div>
+            <p class="ed-header-subcopy">
+              High-stakes corporate simulations and national inter-college championships designed to bridge campus talent with boardroom readiness.
+            </p>
+          </div>
+
+          <div class="ed-dual-panels">
+            <article class="neobrutal-card ed-panel ed-bar-purple reveal-item">
+              <div class="ed-panel-top">
+                <span class="ed-panel-tag">EXECUTIVE MENTORSHIP</span>
+                <h3>Corporate Leaders Fireside &amp; Casing Conclave</h3>
+                <p>
+                  Partnered with industry directors and McKinsey/BCG alumni to deliver practical casing masterclasses and boardroom communication simulations.
+                </p>
+              </div>
+              <a href="#event-gallery" data-route="event-gallery" class="ed-inline-link ed-card-link">View Event Gallery &rarr;</a>
+            </article>
+
+            <article class="neobrutal-card ed-panel ed-bar-aqua reveal-item">
+              <div class="ed-panel-top">
+                <span class="ed-panel-tag">FLAGSHIP EVENT &bull; 1,200+ SPEAKERS</span>
+                <h3>National Inter-College Impromptu Debate Championship</h3>
+                <p>
+                  Brought together 1,200+ student speakers from 45+ premier Indian colleges for rapid-fire impromptu rounds judged by corporate leaders and alumni.
+                </p>
+              </div>
+              <a href="#active-competitions" data-route="active-competitions" class="ed-inline-link ed-card-link">See Flagship Showcases &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 7: VOICES OF STUDENT TRANSFORMATION (Aligned 3-Card Grid) -->
+      <section class="ed-band ed-surface-offwhite">
+        <div class="ed-container">
+          <div class="ed-section-header reveal-item">
+            <div>
+              <span class="ed-eyebrow">Community Voices</span>
+              <h2 class="ed-section-title">Voices of student transformation</h2>
+            </div>
+            <p class="ed-header-subcopy">
+              Real journeys from B-school classrooms, undergraduate leadership boards, and placement-season peer circles.
+            </p>
+          </div>
+
+          <div class="ed-voices-grid">
+            <article class="neobrutal-card ed-voice-card ed-bar-periwinkle reveal-item">
+              <div>
+                <span class="ed-quote-mark">&ldquo;</span>
+                <p>
+                  In my first week at B-school, I shook every time a professor called my name. Four weeks at InteractUp completely rewired my confidence. I ended up placing in top-bracket consulting.
+                </p>
+              </div>
+              <div class="ed-voice-author">
+                <strong>Arjun S.</strong>
+                <span>MBA Student, 2026</span>
+              </div>
+            </article>
+
+            <article class="neobrutal-card ed-voice-card ed-bar-aqua reveal-item">
+              <div>
+                <span class="ed-quote-mark ed-mark-aqua">&ldquo;</span>
+                <p>
+                  Most college clubs are about ego and hierarchy. InteractUp is the complete opposite. It is an authentic safe space where people genuinely cheer for your growth.
+                </p>
+              </div>
+              <div class="ed-voice-author">
+                <strong>Rhea K.</strong>
+                <span>Undergrad Leader</span>
+              </div>
+            </article>
+
+            <article class="neobrutal-card ed-voice-card ed-bar-purple reveal-item">
+              <div>
+                <span class="ed-quote-mark ed-mark-purple">&ldquo;</span>
+                <p>
+                  The Connect Circles saved my mental health during placement season. Having a group of 5,000 supportive peers behind you makes you unstoppable.
+                </p>
+              </div>
+              <div class="ed-voice-author">
+                <strong>Tanvi M.</strong>
+                <span>Core Committee Member</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 8: INITIATIVE & CIRCLE DIRECTORY -->
+      <section class="ed-band ed-surface-white">
+        <div class="ed-container ed-sticky-split">
+          <div class="ed-sticky-sidebar reveal-item">
+            <span class="ed-eyebrow">9 Active Circles</span>
+            <h2 class="ed-section-title">Initiative &amp; circle directory</h2>
+            <p>
+              Jump directly into the peer room, coaching group, or professional network that matches your current goals.
+            </p>
+          </div>
+
+          <div class="ed-directory-grid">
+            <div class="neobrutal-card ed-dir-item ed-bar-periwinkle reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">01</span>
+                <h3>InteractUp WhatsApp Official</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="InteractUp WhatsApp Official" data-modal-type="whatsapp">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-periwinkle reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">02</span>
+                <h3>Connect Circle Registration</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo" data-route="circle-matches">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-periwinkle reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">03</span>
+                <h3>Certified Fluency Coaching</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo" data-route="speak-booth">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-aqua reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">04</span>
+                <h3>LinkedIn Personal Branding</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo" data-route="streak-arena">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-aqua reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">05</span>
+                <h3>Mind Nutrients Peer Network</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo" data-route="mind-nutrients">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-aqua reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">06</span>
+                <h3>Blueprint Syndicate Partners</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo" data-route="startup-launch">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-purple reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">07</span>
+                <h3>Weirdo Theatre Collective</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Weirdo Theatre Collective">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-purple reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">08</span>
+                <h3>Professionals Group (MBA)</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Professionals Group (MBA)">FIND YOUR CIRCLE</button>
+            </div>
+            <div class="neobrutal-card ed-dir-item ed-bar-purple reveal-item">
+              <div class="ed-dir-top">
+                <span class="ed-dir-num">09</span>
+                <h3>Professionals Group (Non-MBA)</h3>
+              </div>
+              <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Professionals Group (Non-MBA)">FIND YOUR CIRCLE</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 9: SOCIAL MEDIA BANNER (Figma Card Alignment) -->
+      <section class="ed-band ed-surface-offwhite ed-social-section">
+        <div class="ed-container">
+          <div class="neobrutal-card ed-social-card reveal-item">
+            <div class="ed-social-copy">
+              <span class="ed-eyebrow ed-eyebrow-card">Stay Connected</span>
+              <h2 class="ed-social-heading">Check us out on social media</h2>
+              <p>See InteractUp's official community updates, live project announcements &amp; campus highlights.</p>
+            </div>
+            <div class="social-buttons">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-social btn-linkedin">
+                <span class="social-badge">in</span> LINKEDIN
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-social btn-instagram">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                INSTAGRAM
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =========================================================
+         VIEW 2: SPEAK BOOTH (Web Audio API & Speech Recognition)
+         ========================================================= -->
+    <div id="view-speak-booth" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="speak-booth-grid">
+        <div class="speak-booth-left">
+          <span class="booth-eyebrow-pill">STAGE ANXIETY ANNIHILATOR</span>
+          <h1 class="subpage-hero-title">THE 30-SECOND<br>SPEAKER BOOTH</h1>
+          <p class="subpage-hero-desc">
+            Ditch the speech jitters. Click "Start Recording" to speak on a spontaneous topic for 30 seconds into your real microphone (with automatic demo fallback), and receive an instant vocal &amp; fluency diagnostic scorecard.
+          </p>
+        </div>
+
+        <div class="neobrutal-card speak-booth-console">
+          <div class="mic-status-row mic-header-row">
+            <div class="mic-status-row">
+              <span id="micStatusDot" class="periwinkle-dot"></span>
+              <span id="micStatusLabel" class="mic-label">MICROPHONE READY</span>
+            </div>
+            <button type="button" id="shuffleTopicBtn" class="btn-mini-ghost">SHUFFLE TOPIC</button>
+          </div>
+
+          <div id="speakerPromptBox" class="speaker-prompt-box">
+            <h2 id="speakerPromptText">Click “Start Recording” to generate a random challenge topic</h2>
+            <div id="speakerTimerDisplay" class="speaker-timer hidden">00:30</div>
+
+            <!-- Real-time Web Audio Frequency Canvas -->
+            <div id="waveformCanvasWrap" class="waveform-canvas-wrap hidden">
+              <canvas id="audioWaveformCanvas" width="460" height="72"></canvas>
+            </div>
+
+            <!-- Live Speech-to-Text Preview -->
+            <div id="liveTranscriptBox" class="live-transcript-box hidden"></div>
+
+            <!-- Diagnostic Scorecard -->
+            <div id="scorecardResult" class="scorecard-result hidden"></div>
+          </div>
+
+          <div class="console-footer-actions">
+            <button type="button" id="startRecordingBtn" class="btn-outline-indigo console-btn">START RECORDING</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="speak-booth-features">
+        <div class="neobrutal-card mini-info-card">
+          <h3>Real-Time Web Audio Waveform</h3>
+          <p>Live frequency analyzer reacts directly to your microphone input with instant demo fallback</p>
+        </div>
+        <div class="neobrutal-card mini-info-card">
+          <h3>Live Fluency &amp; Filler Diagnostics</h3>
+          <p>Measures words-per-minute pacing, filler words ("um", "uh", "like"), and vocal energy</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 3: ACTIVE COMPETITIONS
+         ========================================================= -->
+    <div id="view-active-competitions" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">ACTIVE COMPETITIONS &amp; SHOWCASES</h1>
+        <p class="subpage-subtitle">Compete in supportive, zero-ego live speaking, casing, and product building challenges across India.</p>
+      </div>
+
+      <div class="competitions-grid">
+        <article class="neobrutal-card comp-card">
+          <div class="comp-card-body">
+            <h3>NATIONAL IMPACT &amp; ACHIEVEMENT SHOWCASE</h3>
+            <p>5,000+ students empowered across 45+ premier colleges and 120+ public speaking &amp; debate showcases. Discover how InteractUp creates real student goodwill &amp; leadership across India.</p>
+          </div>
+          <div class="comp-card-footer">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="National Impact & Achievement Showcase">JOIN</button>
+          </div>
+        </article>
+
+        <article class="neobrutal-card comp-card">
+          <div class="comp-card-body">
+            <h3>COLLABORATIVE SOFT SKILLS CASING CHALLENGE</h3>
+            <p>Solve practical business and social problems in friendly groups of 3. Excellent for learning team leadership, building active communication skills, and gaining confident collaboration experience.</p>
+          </div>
+          <div class="comp-card-footer">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="Collaborative Soft Skills Casing Challenge">JOIN</button>
+          </div>
+        </article>
+
+        <article class="neobrutal-card comp-card">
+          <div class="comp-card-body">
+            <h3>IMPROMPTU DEBATES &amp; STAGE PRESENCE</h3>
+            <p>Ditch the stage fright! Register for this quick, fun impromptu speaking challenge. Get a surprise topic, share your ideas in 2 minutes, and claim your certified winner badge.</p>
+          </div>
+          <div class="comp-card-footer">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="Impromptu Debates & Stage Presence">JOIN</button>
+          </div>
+        </article>
+
+        <article class="neobrutal-card comp-card">
+          <div class="comp-card-body">
+            <h3>INTERACTUP NEXUS NATIONAL HACKATHON</h3>
+            <p>InteractUp NEXUS National Hackathon is a multi-round, project-based competition where innovation meets technology. Participants redesign, develop, and deploy a functional next-gen digital identity for InteractUp.</p>
+          </div>
+          <div class="comp-card-footer">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="InteractUp NEXUS National Hackathon">JOIN</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 4: IMMERSION
+         ========================================================= -->
+    <div id="view-immersion" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">INTERACTUP IMMERSION PROGRAMS</h1>
+        <p class="subpage-subtitle">Deep-dive weekend cohorts combining live boardroom simulations, executive mentorship, and small-group fluency coaching.</p>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <span class="milestone-tag">4-WEEK FLUENCY COHORT</span>
+            <h3>Mrs. Shweta Shukla's Small-Group Speaking Immersion</h3>
+            <p>Intensive 4-member batch sessions focused on eliminating hesitation, structuring impromptu answers, and commanding executive presence.</p>
+          </div>
+          <div class="card-action-bottom">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="4-Week Fluency Immersion">APPLY FOR COHORT</button>
+          </div>
+        </article>
+
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <span class="milestone-tag">INDUSTRY SIMULATION</span>
+            <h3>Corporate Casing &amp; Strategy Weekend Sprint</h3>
+            <p>Work alongside McKinsey/BCG alumni and startup founders to crack real business bottlenecks in 48-hour collaborative teams.</p>
+          </div>
+          <div class="card-action-bottom">
+            <button type="button" class="btn-join open-portal-modal" data-modal-title="Corporate Casing Weekend Sprint">JOIN SPRINT</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 5: STREAK ARENA (Simulator + Live PNG Certificate Generator)
+         ========================================================= -->
+    <div id="view-streak-arena" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">CERTIFICATE STREAK SYSTEM</h1>
+        <p class="subpage-subtitle">
+          Win soft-skill competitions, fluency debates, and active showcases to climb the ladder and generate verified achievement certificates.
+        </p>
+      </div>
+
+      <!-- 3 Rules Strip -->
+      <div class="feature-cards-grid subpage-strip">
+        <div class="neobrutal-card feature-card">
+          <h3>Pauses on Loss</h3>
+          <p>Losing does NOT reset your rank! Your achieved milestone level stays safely locked.</p>
+        </div>
+        <div class="neobrutal-card feature-card">
+          <h3>Resume Journey</h3>
+          <p>Your very next victory picks up right where your streak paused.</p>
+        </div>
+        <div class="neobrutal-card feature-card">
+          <h3>LinkedIn Verification</h3>
+          <p>Every certificate includes a unique database verification ID for resumes &amp; LinkedIn.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Streak Simulator Card -->
+      <div class="neobrutal-card simulator-card">
+        <div class="sim-header">
+          <span class="milestone-tag">INTERACTIVE LADDER</span>
+          <h2>STREAK SIMULATOR</h2>
+        </div>
+
+        <div id="streakLadderList" class="ladder-list">
+          <div class="ladder-row" data-step="6"><span><i class="medal-dot gold"></i> GOLD 1</span><span>Gold Medal Level 1 (Max)</span></div>
+          <div class="ladder-row" data-step="5"><span><i class="medal-dot gold"></i> GOLD 2</span><span>Gold Medal Level 2</span></div>
+          <div class="ladder-row" data-step="4"><span><i class="medal-dot silver"></i> SILVER 1</span><span>Silver Medal Level 1</span></div>
+          <div class="ladder-row" data-step="3"><span><i class="medal-dot silver"></i> SILVER 2</span><span>Silver Medal Level 2</span></div>
+          <div class="ladder-row" data-step="2"><span><i class="medal-dot bronze"></i> BRONZE 1</span><span>Bronze Medal Level 1</span></div>
+          <div class="ladder-row" data-step="1"><span><i class="medal-dot bronze"></i> BRONZE 2</span><span>Bronze Medal Level 2</span></div>
+        </div>
+
+        <div class="sim-controls">
+          <button type="button" id="simWinBtn" class="btn-dark-pill">WIN MATCH (+1)</button>
+          <button type="button" id="simLoseBtn" class="btn-outline-indigo btn-auto">LOSE MATCH (PAUSE)</button>
+          <button type="button" id="simResetBtn" class="btn-outline-indigo btn-auto">RESET</button>
+        </div>
+
+        <div class="sim-status-bar">
+          <span>CURRENT LEVEL: <strong id="simLevelLabel">NEWCOMER</strong></span>
+          <span>Win Streak: <strong id="simStreakCount">0</strong></span>
+        </div>
+
+        <div id="simFeedBox" class="sim-feed-box">
+          Welcome to the InteractUp Streak Simulator! Win or lose matches to test our non-punitive progress ladder.
+        </div>
+      </div>
+
+      <!-- Instant Verified Certificate Preview & PNG Downloader -->
+      <div class="neobrutal-card simulator-card stacked-card-gap">
+        <div class="sim-header">
+          <span class="milestone-tag">INSTANT CREDENTIAL PREVIEW</span>
+          <h2>VERIFIED CERTIFICATE GENERATOR</h2>
+        </div>
+        <div class="linkedin-builder-grid">
+          <div class="cert-form-col">
+            <div>
+              <label class="builder-label" for="certNameInput">YOUR FULL NAME ON CERTIFICATE</label>
+              <input id="certNameInput" type="text" class="builder-control" value="Aarav Sharma" placeholder="Enter your full name" maxlength="48" />
+
+              <label class="builder-label field-gap" for="certCollegeInput">COLLEGE / ORGANIZATION</label>
+              <input id="certCollegeInput" type="text" class="builder-control" value="Delhi Technological University" placeholder="Enter college or company" maxlength="64" />
+            </div>
+
+            <div class="sim-controls sim-controls-tight">
+              <button type="button" id="renderCertBtn" class="btn-dark-pill">UPDATE PREVIEW</button>
+              <button type="button" id="downloadCertBtn" class="btn-outline-indigo btn-auto">DOWNLOAD PNG CERTIFICATE</button>
+            </div>
+          </div>
+
+          <div class="cert-canvas-wrap">
+            <canvas id="certificateCanvas" width="900" height="560" aria-label="Verified InteractUp Certificate Preview"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Viral LinkedIn Portfolio Builder Card -->
+      <div class="neobrutal-card simulator-card stacked-card-gap">
+        <div class="sim-header">
+          <span class="milestone-tag">PERSONAL BRANDING TOOL</span>
+          <h2>VIRAL LINKEDIN PORTFOLIO BUILDER</h2>
+        </div>
+
+        <div class="linkedin-builder-grid">
+          <div class="builder-inputs">
+            <label class="builder-label" for="accomplishmentSelect">SELECT YOUR ACCOMPLISHMENT</label>
+            <select id="accomplishmentSelect" class="builder-control">
+              <option value="Completed weekly Fluency Debate Session">Completed weekly Fluency Debate Session</option>
+              <option value="Won Impromptu Stage Presence Challenge">Won Impromptu Stage Presence Challenge</option>
+              <option value="Solved Collaborative Soft Skills Casing Challenge">Solved Collaborative Soft Skills Casing Challenge</option>
+              <option value="Unlocked Bronze Medal Verification on InteractUp">Unlocked Bronze Medal Verification on InteractUp</option>
+            </select>
+
+            <label class="builder-label field-gap" for="winSentenceInput">DESCRIBE YOUR WIN IN 1 SENTENCE</label>
+            <input id="winSentenceInput" type="text" class="builder-control" value="I finally conquered my stage fear and spoke for 2 minutes straight without hesitation!" />
+
+            <button type="button" id="generatePostBtn" class="cta-banner-btn builder-submit-btn">
+              GENERATE COPYWRITER POST
+            </button>
+          </div>
+
+          <div class="builder-preview">
+            <div class="preview-author-row">
+              <span class="avatar-badge">IB</span>
+              <div>
+                <strong>InteractUp Student Builder</strong>
+                <div class="author-subline">Upskilling in Soft Skills &amp; Impromptu Debating</div>
+              </div>
+            </div>
+            <textarea id="generatedPostOutput" class="post-output-area" readonly>Click "Generate Copywriter Post" to format your custom personal branding post...</textarea>
+            <button type="button" id="copyPostBtn" class="btn-outline-indigo copy-btn-gap">COPY POST CONTENT</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 6: EVENT GALLERY
+         ========================================================= -->
+    <div id="view-event-gallery" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">THE LIVE EXPERIENCE GALLERY</h1>
+        <p class="subpage-subtitle">Real-life glimpses of our masterclasses, mock presses, debate battles, and offline networking chapters.</p>
+
+        <div class="gallery-filters" id="galleryFilters">
+          <button type="button" class="filter-chip active" data-filter="all">ALL ARCHIVE</button>
+          <button type="button" class="filter-chip" data-filter="leader">LEADER TALKS</button>
+          <button type="button" class="filter-chip" data-filter="debates">DEBATES &amp; BATTLES</button>
+          <button type="button" class="filter-chip" data-filter="reels">REELS &amp; CLIPS</button>
+          <button type="button" class="filter-chip" data-filter="workshops">WORKSHOPS &amp; MEETUPS</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="neobrutal-card gallery-card" data-category="reels">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1200&h=750&q=80" alt="Mock press stage session" loading="lazy" />
+            <span class="gallery-badge">REELS &amp; CLIPS</span>
+          </div>
+          <div class="gallery-body">
+            <h3>MOCK PRESS: COMEDY &amp; WIT SIMULATION</h3>
+            <p>A high-energy mock press session demonstrating confident humor, body language, and spontaneous speech skills.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card" data-category="debates">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&h=750&q=80" alt="Policy debate roleplay" loading="lazy" />
+            <span class="gallery-badge">DEBATES &amp; BATTLES</span>
+          </div>
+          <div class="gallery-body">
+            <h3>MOCK PRESS: PUBLIC POLICY CROSS-EXAM</h3>
+            <p>An incredible mock press event where student builders roleplay press conferences under rapid cross-examination.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card" data-category="reels">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&h=750&q=80" alt="JAM speaking round" loading="lazy" />
+            <span class="gallery-badge">REELS &amp; CLIPS</span>
+          </div>
+          <div class="gallery-body">
+            <h3>REEL: JAM 2.0 SPEAKING CLASH</h3>
+            <p>High-energy visual recap of student builders crushing stage anxiety in 60-second impromptu games.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card" data-category="leader">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&h=750&q=80" alt="Startup founder fireside talk" loading="lazy" />
+            <span class="gallery-badge">LEADER TALKS</span>
+          </div>
+          <div class="gallery-body">
+            <h3>INSPIRE TALK: SCALING TECH &amp; OPERATIONS</h3>
+            <p>Tech founders share keys to scaling high-velocity operations and cracking software mastermind frameworks.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card" data-category="leader">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&h=750&q=80" alt="Executive leadership masterclass" loading="lazy" />
+            <span class="gallery-badge">LEADER TALKS</span>
+          </div>
+          <div class="gallery-body">
+            <h3>LEADER TALK: CONSULTING &amp; FINANCE ELITE</h3>
+            <p>An open masterclass exploring operational rigor, structured corporate problem-solving, and executive presence.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card" data-category="workshops">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&h=750&q=80" alt="Offline student meetup" loading="lazy" />
+            <span class="gallery-badge">WORKSHOPS &amp; MEETUPS</span>
+          </div>
+          <div class="gallery-body">
+            <h3>SHAPING LEADERS: HR &amp; RESUME CASING</h3>
+            <p>Deep dive into recruitment psychology, resume casing reviews, and building corporate communication confidence.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 7: CIRCLE MATCHES QUIZ
+         ========================================================= -->
+    <div id="view-circle-matches" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="neobrutal-card quiz-container-card">
+        <div class="subpage-header-center quiz-header-tight">
+          <h1 class="subpage-title quiz-card-title">FIND YOUR PERFECT CIRCLE</h1>
+          <p class="subpage-subtitle quiz-card-sub">Answer 3 brief questions to determine which InteractUp initiatives suit your immediate goals.</p>
+          <div class="quiz-progress-track">
+            <div id="quizProgressBar" class="quiz-progress-fill" style="width: 33%;"></div>
+          </div>
+        </div>
+
+        <div id="quizBody">
+          <h2 id="quizQuestionTitle" class="quiz-question">1. WHAT IS YOUR CURRENT PROFILE?</h2>
+          <div id="quizOptionsList" class="quiz-options-list"></div>
+        </div>
+
+        <div id="quizResultBox" class="quiz-result-box hidden"></div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 8: NATIONAL CORE COMMITTEE
+         ========================================================= -->
+    <div id="view-national-core-committee" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">NATIONAL CORE COMMITTEE</h1>
+        <p class="subpage-subtitle">Student leaders driving campus chapters, national debate circuits, and zero-ego peer mentorship across 45+ colleges.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="neobrutal-card gallery-card">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&h=750&q=80" alt="Campus Chapter Directors" loading="lazy" />
+            <span class="gallery-badge">CAMPUS EXPANSION</span>
+          </div>
+          <div class="gallery-body">
+            <h3>CAMPUS CHAPTER DIRECTORS</h3>
+            <p>Lead official InteractUp chapters on your university campus, host weekly debate circles, and unlock national sponsorships.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&h=750&q=80" alt="Fluency Moderators" loading="lazy" />
+            <span class="gallery-badge">SPEAKING &amp; DEBATES</span>
+          </div>
+          <div class="gallery-body">
+            <h3>FLUENCY &amp; DEBATE MODERATORS</h3>
+            <p>Curate impromptu speaking prompts, moderate live rooms, and mentor newcomers conquering stage anxiety.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card gallery-card">
+          <div class="gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&h=750&q=80" alt="Industry & R&D Committee" loading="lazy" />
+            <span class="gallery-badge">INDUSTRY &amp; R&amp;D</span>
+          </div>
+          <div class="gallery-body">
+            <h3>CORPORATE &amp; R&amp;D COMMITTEE</h3>
+            <p>Partner with industry directors to bring real business casing challenges and internship pipelines to student builders.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="centered-action-row">
+        <button type="button" class="cta-banner-btn open-portal-modal cta-constrained" data-modal-title="National Core Committee & Campus Chapter">
+          APPLY FOR CORE COMMITTEE
+        </button>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 9: MEMBERS
+         ========================================================= -->
+    <div id="view-members" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">COMMUNITY MEMBERS &amp; SPOTLIGHTS</h1>
+        <p class="subpage-subtitle">A non-ego network of undergrads, MBA candidates, founders, and performers cheering for each other's growth.</p>
+      </div>
+
+      <div class="portal-grid">
+        <div class="neobrutal-card portal-card">
+          <div>
+            <span class="milestone-tag">MBA COHORT</span>
+            <h3>ARJUN S. — CONSULTING TRACK</h3>
+            <p class="card-meta-copy">Completed 18 Impromptu Debates &bull; Gold Streak Level 2</p>
+          </div>
+          <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Connect with MBA Cohort">CONNECT IN CIRCLE</button>
+        </div>
+
+        <div class="neobrutal-card portal-card">
+          <div>
+            <span class="milestone-tag">UNDERGRAD LEADER</span>
+            <h3>RHEA K. — CAMPUS CHAPTER HEAD</h3>
+            <p class="card-meta-copy">Hosted 25+ Fluency Sessions &bull; 300+ Students Mentored</p>
+          </div>
+          <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Connect with Undergrad Leaders">CONNECT IN CIRCLE</button>
+        </div>
+
+        <div class="neobrutal-card portal-card">
+          <div>
+            <span class="milestone-tag">CORE COMMITTEE</span>
+            <h3>TANVI M. — WELLNESS &amp; CIRCLES</h3>
+            <p class="card-meta-copy">Lead Moderator for Connect Circles &amp; Placement Support</p>
+          </div>
+          <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Connect with Core Committee">CONNECT IN CIRCLE</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 10: STARTUP LAUNCH
+         ========================================================= -->
+    <div id="view-startup-launch" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">STARTUP LAUNCHPAD</h1>
+        <p class="subpage-subtitle">Turn theories into real execution. Co-create early-stage products and track operational checklists.</p>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <h3>STARTUP CHECK-IN GUIDELINES</h3>
+            <hr class="card-divider" />
+            <p class="card-lead-copy">
+              Our weekly peer checking session focuses on getting early feedback, resolving launch roadblocks, and building minimum viable products. Zero transactional card-swapping. Just peer ownership.
+            </p>
+            <div class="guideline-item">
+              <strong>MVP TESTING:</strong>
+              <p>Launch a functional, simple mockup of your business to the community.</p>
+            </div>
+            <div class="guideline-item">
+              <strong>CO-FOUNDER MATCHMAKING:</strong>
+              <p>Interconnect with peers across engineering, medicine, law, design, and business who complement your operating qualities.</p>
+            </div>
+            <div class="guideline-item">
+              <strong>VENTURE PITCHING:</strong>
+              <p>Share outlines and pitch files inside safe weekend showcases.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <h3>CO-FOUNDER MATCHING PORTAL</h3>
+            <hr class="card-divider" />
+            <p class="card-lead-copy">
+              Submit your startup idea outline and list what operational skills you are seeking. Our system matches you directly with compatible builder profiles.
+            </p>
+            <div class="chapter-img-frame full-img-frame">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=1200&h=750&q=80" alt="Student startup founders whiteboarding" loading="lazy" />
+            </div>
+          </div>
+          <button type="button" class="cta-banner-btn open-portal-modal subpage-full-cta" data-modal-title="Startup Pitch Deck & Co-Founder Match">
+            SUBMIT PITCH DECK
+          </button>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 11: MIND NUTRIENTS
+         ========================================================= -->
+    <div id="view-mind-nutrients" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">MIND NUTRIENTS</h1>
+        <p class="subpage-subtitle">Weekly peer-learning batches where members across every discipline take turns teaching practical modern frameworks.</p>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <h3>HOW MIND NUTRIENTS OPERATES</h3>
+            <hr class="card-divider" />
+            <p class="card-lead-copy">
+              Every week, groups of 6–7 student builders pick complex modern topics (AI workflows, policy &amp; law, healthcare/tech systems, strategy, valuation) to study independently and then teach in 10 minutes.
+            </p>
+            <div class="inner-highlight-box">
+              <p>&#128161; <strong>Refines rapid thought structuring</strong> under strict timers.</p>
+              <p>&#128161; <strong>Accelerates upskilling</strong> by teaching others what you learn.</p>
+              <p>&#128161; <strong>Builds lasting, zero-jealousy</strong> professional networks.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <h3>APPLY TO INVITE-ONLY CIRCLE</h3>
+            <hr class="card-divider" />
+            <p class="card-lead-copy">
+              To preserve high-quality sharing, batches are strictly invite-only. Apply to the weekend active showcase to secure your invitation badge.
+            </p>
+            <div class="chapter-img-frame full-img-frame">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&h=750&q=80" alt="Peer learning study group" loading="lazy" />
+            </div>
+          </div>
+          <button type="button" class="btn-dark-pill open-portal-modal full-dark-cta" data-modal-title="Mind Nutrients Invite Allocation">
+            APPLY FOR INVITE ALLOCATION
+          </button>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 12: PARTNERS, BRANDS & COLLEGES HUB
+         ========================================================= -->
+    <div id="view-partners" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">PARTNER WITH INTERACTUP</h1>
+        <p class="subpage-subtitle">
+          A registered national-level youth NGO bridging 5,000+ ambitious students with forward-thinking brands, universities, recruiters, and international summits.
+        </p>
+
+        <div class="gallery-filters" id="partnerTabs">
+          <button type="button" class="filter-chip active" data-partner-tab="brands">FOR COMPANIES &amp; BRANDS</button>
+          <button type="button" class="filter-chip" data-partner-tab="colleges">FOR COLLEGES &amp; INSTITUTIONS</button>
+          <button type="button" class="filter-chip" data-partner-tab="global">INTERNATIONAL &amp; MENTORS</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: BRANDS & COMPANIES -->
+      <div id="partner-panel-brands" class="partner-panel">
+        <div class="portal-grid">
+          <article class="neobrutal-card portal-card">
+            <div>
+              <span class="milestone-tag">BRAND SPONSORSHIP</span>
+              <h3>NATIONAL HACKATHON &amp; CASING PARTNER</h3>
+              <p class="card-meta-copy">
+                Co-brand national case competitions and problem statements. Put your product directly in front of 5,000+ Gen-Z builders across 45+ premier campuses.
+              </p>
+            </div>
+            <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Brand Sponsorship Inquiry">REQUEST SPONSOR DECK</button>
+          </article>
+
+          <article class="neobrutal-card portal-card">
+            <div>
+              <span class="milestone-tag">TALENT PIPELINE</span>
+              <h3>PRE-VETTED INTERNSHIP &amp; HIRING ACCESS</h3>
+              <p class="card-meta-copy">
+                Hire communication-tested Gold &amp; Silver Streak achievers who have proven stage confidence, structured thinking, and collaborative execution.
+              </p>
+            </div>
+            <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Campus Hiring & Talent Pipeline">ACCESS TALENT POOL</button>
+          </article>
+
+          <article class="neobrutal-card portal-card">
+            <div>
+              <span class="milestone-tag">CSR &amp; IMPACT</span>
+              <h3>REGISTERED NGO YOUTH EMPOWERMENT</h3>
+              <p class="card-meta-copy">
+                Support 100% free public speaking, mental wellness, and leadership literacy across Tier-1, Tier-2, and Tier-3 student ecosystems in India.
+              </p>
+            </div>
+            <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="CSR & NGO Impact Partnership">PARTNER ON CSR</button>
+          </article>
+        </div>
+
+        <!-- Interactive Brand & Campus Reach Estimator -->
+        <div class="neobrutal-card simulator-card stacked-card-gap">
+          <div class="sim-header">
+            <span class="milestone-tag">INTERACTIVE COLLABORATION PLANNER</span>
+            <h2>ESTIMATE YOUR CAMPUS CAMPAIGN IMPACT</h2>
+          </div>
+
+          <div class="linkedin-builder-grid">
+            <div>
+              <label class="builder-label" for="campusRangeInput">TARGET NUMBER OF COLLEGES: <strong id="campusRangeValue">15 Colleges</strong></label>
+              <input id="campusRangeInput" type="range" min="5" max="45" step="5" value="15" class="range-slider" />
+
+              <label class="builder-label field-gap" for="campaignFormatSelect">COLLABORATION FORMAT</label>
+              <select id="campaignFormatSelect" class="builder-control">
+                <option value="case">National Casing &amp; Product Sprint</option>
+                <option value="debate">Inter-College Debate &amp; Stage Showcase</option>
+                <option value="hiring">Verified Talent Hiring &amp; Fireside Track</option>
+              </select>
+
+              <button type="button" class="cta-banner-btn open-portal-modal builder-submit-btn" data-modal-title="Custom Brand & Campus Campaign Proposal">
+                BOOK PARTNER DISCOVERY CALL
+              </button>
+            </div>
+
+            <div class="inner-highlight-box estimator-output-box">
+              <p><strong>Estimated Student Reach:</strong> <span id="estStudents">1,650+ Active Builders</span></p>
+              <p><strong>Live Campus Showcases:</strong> <span id="estShowcases">30 Guided Sessions</span></p>
+              <p><strong>Verified LinkedIn Brand Impressions:</strong> <span id="estImpressions">85,000+ Organic Reach</span></p>
+              <p><strong>Shortlisted Top Performers:</strong> <span id="estTalent">90 Pre-Vetted Finalists</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: COLLEGES & EDUCATIONAL INSTITUTIONS -->
+      <div id="partner-panel-colleges" class="partner-panel hidden">
+        <div class="milestones-grid">
+          <article class="neobrutal-card milestone-card">
+            <div>
+              <span class="milestone-tag">OFFICIAL CAMPUS CHAPTER</span>
+              <h3>Bring InteractUp to Your Placement &amp; Student Cell</h3>
+              <hr class="card-divider" />
+              <div class="guideline-item">
+                <strong>PLACEMENT READINESS:</strong>
+                <p>Structured GD/PI, impromptu speaking, and executive communication drills for undergrad &amp; MBA batches.</p>
+              </div>
+              <div class="guideline-item">
+                <strong>LIVE INDUSTRY PROJECTS &amp; R&amp;D:</strong>
+                <p>Connect faculty and student clubs with real corporate problem statements and national hackathon tracks.</p>
+              </div>
+              <div class="guideline-item">
+                <strong>ZERO STUDENT FEES:</strong>
+                <p>100% accessible chapter onboarding backed by InteractUp's National Core Committee.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="neobrutal-card milestone-card">
+            <div>
+              <span class="milestone-tag">INSTITUTIONAL MOU</span>
+              <h3>Co-Host National Showcases on Your Campus</h3>
+              <hr class="card-divider" />
+              <p class="card-lead-copy">
+                Join 45+ partner colleges receiving verified national visibility, guest corporate speakers, and certified leadership credentials for student coordinators.
+              </p>
+              <div class="chapter-img-frame full-img-frame">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&h=750&q=80" alt="University auditorium showcase" loading="lazy" />
+              </div>
+            </div>
+            <button type="button" class="cta-banner-btn open-portal-modal subpage-full-cta" data-modal-title="Official College Chapter & Institutional MoU">
+              LAUNCH A CAMPUS CHAPTER
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 3: INTERNATIONAL SUMMITS & MENTORS -->
+      <div id="partner-panel-global" class="partner-panel hidden">
+        <div class="milestones-grid">
+          <article class="neobrutal-card milestone-card">
+            <div>
+              <span class="milestone-tag">GLOBAL DELEGATIONS</span>
+              <h3>International Youth Summits &amp; Cross-Border Dialogues</h3>
+              <p class="card-lead-copy">
+                InteractUp builds bridges between Indian youth leaders and international student communities through global policy simulations, virtual exchanges, and delegation fellowships.
+              </p>
+            </div>
+            <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="International Youth Summit Collaboration">COLLABORATE GLOBALLY</button>
+          </article>
+
+          <article class="neobrutal-card milestone-card">
+            <div>
+              <span class="milestone-tag">EXECUTIVE MENTORS &amp; JUDGES</span>
+              <h3>Judge a National Showcase or Lead a Fireside</h3>
+              <p class="card-lead-copy">
+                Industry leaders, founders, and alumni mentors spend just 60 minutes a month shaping the next generation of confident communicators and entrepreneurs.
+              </p>
+            </div>
+            <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Executive Mentor & Judge Panel">JOIN MENTOR PANEL</button>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 13: NEWS & ANNOUNCEMENTS
+         ========================================================= -->
+    <div id="view-news" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">ANNOUNCEMENTS &amp; NEWSLETTERS</h1>
+        <p class="subpage-subtitle">Stay updated with live community milestones, debate schedules, and open workshop slots.</p>
+      </div>
+
+      <div class="portal-grid">
+        <article class="neobrutal-card portal-card">
+          <div>
+            <div class="news-meta-row">
+              <span class="news-pill coral">ACTIVE SLOTS</span>
+              <span class="news-date">May 2026</span>
+            </div>
+            <h3 class="news-card-title">Mrs. Shukla's Fluency Chapters: Mon/Wed Slots Open</h3>
+            <p class="card-meta-copy">
+              Mrs. Shweta Shukla has opened 2 remaining slot allocations for the intensive impromptu speaking and operations coaching batches. Batch sizes are strictly capped at 4 people.
+            </p>
+          </div>
+          <button type="button" class="btn-dark-pill open-portal-modal full-dark-cta-sm" data-modal-title="Mrs. Shukla's Fluency Slot Allocation">
+            BOOK SLOT ALLOCATION
+          </button>
+        </article>
+
+        <article class="neobrutal-card portal-card">
+          <div>
+            <div class="news-meta-row">
+              <span class="news-pill periwinkle">COMMUNITY UPDATE</span>
+              <span class="news-date">May 2026</span>
+            </div>
+            <h3 class="news-card-title">Connect Circle: City Chapter Bangalore Meetup</h3>
+            <p class="card-meta-copy">
+              Announcing the offline Bangalore Chapter mixer for students and professionals across all streams next weekend. Exchange zero-ego referrals and share CV diagnostics.
+            </p>
+          </div>
+          <button type="button" class="btn-outline-indigo open-portal-modal" data-modal-title="Bangalore City Chapter Meetup">
+            REQUEST INVITE
+          </button>
+        </article>
+
+        <article class="neobrutal-card portal-card">
+          <div>
+            <div class="news-meta-row">
+              <span class="news-pill mint">GLOBAL ACHIEVEMENT</span>
+              <span class="news-date">May 2026</span>
+            </div>
+            <h3 class="news-card-title">InteractUp Crosses 5,000 Confident Builders</h3>
+            <p class="card-meta-copy">
+              We are thrilled to celebrate reaching 5,000 active members in our virtual community! Together, we have solved over 400 business casing outlines and helped 300+ students conquer stage anxiety.
+            </p>
+          </div>
+          <button type="button" class="btn-outline-indigo" data-route="circle-matches">
+            JOIN THE COMMUNITY
+          </button>
+        </article>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         VIEW 14: OTHER / FAQ
+         ========================================================= -->
+    <div id="view-other" class="page-view">
+      <button type="button" class="back-home-btn" data-route="home">
+        <span class="back-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="back-home-label">Back To Home</span>
+      </button>
+
+      <div class="subpage-header-center">
+        <h1 class="subpage-title">ABOUT INTERACTUP &amp; FAQ</h1>
+        <p class="subpage-subtitle">A registered national-level NGO empowering young people through opportunities, leadership, innovation, and collaboration.</p>
+      </div>
+
+      <div class="milestones-grid">
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <span class="milestone-tag">100% STUDENT-FIRST</span>
+            <h3>Is InteractUp really free for students?</h3>
+            <p>Yes! Our core impromptu debate rooms, Connect Circles, and peer learning initiatives are 100% free so every student across India can overcome stage fear without financial barriers.</p>
+          </div>
+        </article>
+
+        <article class="neobrutal-card milestone-card">
+          <div>
+            <span class="milestone-tag">INSTITUTIONAL COLLABORATION</span>
+            <h3>Host an Inter-College Showcase or Sponsor an Event</h3>
+            <p class="card-lead-copy">Partner with our New Delhi headquarters team to co-host certified soft-skill competitions, casing conclaves, and executive fireside chats.</p>
+          </div>
+          <button type="button" class="btn-outline-indigo" data-route="partners">VISIT PARTNERS &amp; COLLEGES HUB</button>
+        </article>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER (Locked Figma Slate Bar with Sun/Moon Toggle) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top-row">
+        <span class="footer-brand">INTERACTUP</span>
+
+        <div class="theme-switch-wrapper" title="Switch Light / Dark Mode">
+          <svg class="theme-icon sun-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+          </svg>
+
+          <label class="switch" aria-label="Dark mode toggle">
+            <input type="checkbox" id="footerThemeSwitch" />
+            <span class="slider"></span>
+          </label>
+
+          <svg class="theme-icon moon-svg" width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </div>
+      </div>
+
+      <div class="footer-bottom-grid">
+        <div class="footer-contact">
+          <p><strong>Official E-Mail:</strong> <a href="mailto:admin@interactup.in">admin@interactup.in</a></p>
+          <p><strong>Phone Number:</strong> <a href="tel:+918383848516">+91 8383848516</a></p>
+          <p><strong>Headquarters:</strong> New Delhi, Delhi, India</p>
+        </div>
+        <div class="footer-quick-meta">
+          <p>Registered National-Level Youth NGO &bull; Empowering 5,000+ Student Builders</p>
+          <p class="footer-shortcut-hint">Tip: Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere to quick-jump across portals</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Application Modal -->
+  <div id="actionModal" class="modal-backdrop" aria-hidden="true">
+    <div class="neobrutal-card modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" id="closeModalBtn" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modalFormState">
+        <span class="milestone-tag">INTERACTUP REGISTRATION</span>
+        <h3 id="modalTitle">Join InteractUp</h3>
+        <p id="modalDesc">Complete your quick student registration to get connected with your circle.</p>
+        <form id="portalForm" class="modal-form" novalidate>
+          <input id="modalUserName" type="text" placeholder="Your Full Name" maxlength="120" required />
+          <input id="modalUserEmail" type="email" placeholder="College / Work Email" maxlength="190" required />
+          <input id="modalUserOrg" type="text" placeholder="College / Company Name" maxlength="160" required />
+          <div id="modalFormError" class="modal-form-error hidden" role="alert"></div>
+          <button type="submit" class="cta-banner-btn modal-submit">SUBMIT REGISTRATION</button>
+        </form>
+        <div id="whatsappDirectRow" class="whatsapp-direct-row hidden">
+          <span>Prefer instant access?</span>
+          <a href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noopener noreferrer" class="whatsapp-direct-link">Open Official WhatsApp Group &rarr;</a>
+        </div>
+      </div>
+
+      <div id="modalSuccessState" class="modal-success-state hidden">
+        <div class="success-check-circle" aria-hidden="true">&#10003;</div>
+        <span class="milestone-tag">REGISTRATION CONFIRMED</span>
+        <h3 id="successHeading">You're In!</h3>
+        <p id="successSubtext">Your spot has been registered and our coordinators will reach out shortly.</p>
+        <div class="reg-id-row">
+          <div class="reg-id-pill">Reference ID: <strong id="regRefCode">IU-2026-0000</strong></div>
+          <button type="button" id="copyRefIdBtn" class="btn-copy-id">COPY ID</button>
+        </div>
+        <div class="success-actions">
+          <a href="https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh" target="_blank" rel="noopener noreferrer" class="btn-whatsapp whatsapp-link-btn">Join Official WhatsApp Group</a>
+          <button type="button" id="doneModalBtn" class="btn-outline-indigo">DONE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick-Jump Command Palette Modal (Ctrl+K) -->
+  <div id="commandModal" class="modal-backdrop" aria-hidden="true">
+    <div class="neobrutal-card command-box" role="dialog" aria-modal="true" aria-label="Quick Navigation Search">
+      <div class="command-header">
+        <input type="text" id="commandSearchInput" class="command-input" placeholder="Search pages, competitions, Speak Booth, Partners, Quiz..." autocomplete="off" />
+        <button type="button" id="closeCommandBtn" class="command-esc-btn">ESC</button>
+      </div>
+      <div id="commandResultsList" class="command-results"></div>
+    </div>
+  </div>
+
+  <!-- Non-Intrusive Toast Notification -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
